@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CYBER SECURITY | Next-Gen Defense & Education Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Background Grid & Glow -->
+  <div class="cyber-bg">
+    <div class="cyber-grid"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- App Layout -->
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M12 8v4M12 16h.01"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">CYBER SECURITY</span>
+          <span class="brand-badge">DEMO OS v4.2</span>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Command Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="courses">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Academy Courses</span>
+        </button>
+        <button class="nav-item" data-view="quizzes">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>Awareness Quizzes</span>
+        </button>
+        <button class="nav-item" data-view="tools">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span>Password Analyzer</span>
+        </button>
+        <button class="nav-item" data-view="architecture">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+          <span>Network Diagrams</span>
+        </button>
+        <button class="nav-item" data-view="articles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <span>Intel & Articles</span>
+        </button>
+        <button class="nav-item" data-view="profile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Operative Profile</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sim-notice">
+          <span class="pulse-dot"></span>
+          <span>SIMULATION ENVIRONMENT</span>
+        </div>
+        <p class="disclaimer-text">All telemetry & threat metrics are synthetic educational data.</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="global-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input type="text" id="globalSearchInput" placeholder="Search courses, intel, protocols...">
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="xp-pill" title="Operative Experience Points">
+            <span class="xp-label">XP</span>
+            <span class="xp-value" id="headerXp">0</span>
+          </div>
+          <button class="theme-toggle" id="themeToggle" title="Toggle Dark/Light Theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <div class="user-avatar-chip" data-view-trigger="profile">
+            <span class="avatar-initials" id="headerInitials">OP</span>
+            <span class="avatar-rank" id="headerRank">Recruit</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Views Container -->
+      <div class="views-wrapper">
+        
+        <!-- 1. COMMAND DASHBOARD VIEW -->
+        <section class="view-section active" id="view-dashboard">
+          <div class="section-header">
+            <div>
+              <h1>Security Command Center</h1>
+              <p class="subtitle">Real-time fictional telemetry, defense readiness, and simulated threat statistics.</p>
+            </div>
+            <div class="header-actions">
+              <button class="btn btn-outline" id="simulateAlertBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                Refresh Demo Telemetry
+              </button>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="kpi-grid">
+            <div class="glass-card kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-title">Defense Readiness</span>
+                <span class="badge badge-success">OPTIMAL</span>
+              </div>
+              <div class="kpi-value" id="kpiReadiness">94.8%</div>
+              <div class="kpi-bar"><div class="kpi-fill" style="width: 94.8%"></div></div>
+              <span class="kpi-foot">+2.4% since last training module</span>
+            </div>
+
+            <div class="glass-card kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-title">Simulated Threats Blocked</span>
+                <span class="badge badge-cyan">DEMO DATA</span>
+              </div>
+              <div class="kpi-value" id="kpiBlocked">14,892</div>
+              <div class="kpi-trend positive">99.92% automated mitigation rate</div>
+              <span class="kpi-foot">Last 30 days synthetic sandbox logs</span>
+            </div>
+
+            <div class="glass-card kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-title">Active Defense Posture</span>
+                <span class="badge badge-warning">ELEVATED</span>
+              </div>
+              <div class="kpi-value" id="kpiPosture">DEFCON 3</div>
+              <div class="kpi-trend">Zero-Trust Enforcement Active</div>
+              <span class="kpi-foot">Global phishing wave simulation</span>
+            </div>
+
+            <div class="glass-card kpi-card">
+              <div class="kpi-top">
+                <span class="kpi-title">Training Completion</span>
+                <span class="badge badge-purple">ACADEMY</span>
+              </div>
+              <div class="kpi-value" id="kpiTraining">0 / 6</div>
+              <div class="kpi-bar"><div class="kpi-fill purple" id="kpiTrainingBar" style="width: 0%"></div></div>
+              <span class="kpi-foot">Complete courses to boost rank</span>
+            </div>
+          </div>
+
+          <!-- Analytics & Telemetry Row -->
+          <div class="dashboard-grid">
+            <!-- Threat Vector Breakdown Chart -->
+            <div class="glass-card chart-card">
+              <div class="card-header">
+                <h3>Simulated Threat Vector Distribution</h3>
+                <span class="tag">Fictional Analytics</span>
+              </div>
+              <div class="bar-chart-container" id="threatChart">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+
+            <!-- Live Fictional Event Stream -->
+            <div class="glass-card feed-card">
+              <div class="card-header">
+                <h3>Simulated Defense Event Log</h3>
+                <span class="live-indicator"><span class="pulse-dot"></span> STREAMING</span>
+              </div>
+              <div class="event-log-list" id="eventLogList">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. ACADEMY COURSES VIEW -->
+        <section class="view-section" id="view-courses">
+          <div class="section-header">
+            <div>
+              <h1>Cybersecurity Academy</h1>
+              <p class="subtitle">Interactive defensive security modules. Progress is saved automatically to your browser.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="category-pills" id="courseFilters">
+              <button class="pill active" data-category="all">All Modules</button>
+              <button class="pill" data-category="Network Defense">Network Defense</button>
+              <button class="pill" data-category="Cryptography">Cryptography</button>
+              <button class="pill" data-category="Social Engineering">Social Engineering</button>
+              <button class="pill" data-category="AppSec">AppSec</button>
+            </div>
+          </div>
+
+          <div class="cards-grid" id="coursesGrid">
+            <!-- Populated via JS -->
+          </div>
+        </section>
+
+        <!-- 3. INTERACTIVE QUIZZES VIEW -->
+        <section class="view-section" id="view-quizzes">
+          <div class="section-header">
+            <div>
+              <h1>Security Awareness Drills</h1>
+              <p class="subtitle">Test your threat recognition and incident response instincts.</p>
+            </div>
+          </div>
+
+          <div class="quiz-container glass-card" id="quizContainer">
+            <!-- Populated via JS -->
+          </div>
+        </section>
+
+        <!-- 4. PASSWORD STRENGTH CHECKER VIEW -->
+        <section class="view-section" id="view-tools">
+          <div class="section-header">
+            <div>
+              <h1>Local Cryptographic Password Analyzer</h1>
+              <p class="subtitle">100% client-side evaluation. Your input never leaves this browser tab.</p>
+            </div>
+          </div>
+
+          <div class="tool-grid">
+            <div class="glass-card password-card">
+              <div class="privacy-banner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <span>Zero-Transmission Guarantee: Computed locally in memory via JavaScript.</span>
+              </div>
+
+              <div class="input-group">
+                <label for="passwordInput">Enter Test Passphrase</label>
+                <div class="password-input-wrap">
+                  <input type="password" id="passwordInput" placeholder="Type a password to analyze entropy..." autocomplete="off">
+                  <button type="button" class="icon-btn" id="togglePasswordVis" title="Show/Hide Password">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                  </button>
+                  <button type="button" class="btn btn-sm btn-outline" id="generatePassBtn">Generate Strong</button>
+                </div>
+              </div>
+
+              <div class="strength-meter-wrap">
+                <div class="strength-header">
+                  <span id="strengthLabel">Awaiting Input</span>
+                  <span id="entropyScore">0 bits of entropy</span>
+                </div>
+                <div class="strength-segments">
+                  <div class="segment" id="seg1"></div>
+                  <div class="segment" id="seg2"></div>
+                  <div class="segment" id="seg3"></div>
+                  <div class="segment" id="seg4"></div>
+                </div>
+              </div>
+
+              <div class="crack-time-box">
+                <span class="crack-label">Estimated Offline Brute-Force Time (100B guesses/sec):</span>
+                <span class="crack-value" id="crackTimeDisplay">—</span>
+              </div>
+
+              <ul class="criteria-list" id="passwordCriteria">
+                <li data-check="length"><span class="check-icon">○</span> Minimum 12 characters (16+ recommended)</li>
+                <li data-check="upper"><span class="check-icon">○</span> Uppercase letters (A–Z)</li>
+                <li data-check="lower"><span class="check-icon">○</span> Lowercase letters (a–z)</li>
+                <li data-check="number"><span class="check-icon">○</span> Numeric digits (0–9)</li>
+                <li data-check="symbol"><span class="check-icon">○</span> Special symbols (!@#$%^&*)</li>
+                <li data-check="pattern"><span class="check-icon">○</span> No common dictionary sequences (e.g., 1234, qwerty)</li>
+              </ul>
+            </div>
+
+            <div class="glass-card info-panel">
+              <h3>Defensive Password Best Practices</h3>
+              <div class="tip-item">
+                <h4>1. Length Beats Complexity</h4>
+                <p>A 4-word random passphrase like <code>correct-horse-battery-staple</code> resists brute-force attacks far better than an 8-character password with symbols.</p>
+              </div>
+              <div class="tip-item">
+                <h4>2. Eliminate Credential Reuse</h4>
+                <p>Attackers use breached databases from minor sites to perform credential stuffing against banking and email accounts.</p>
+              </div>
+              <div class="tip-item">
+                <h4>3. Hardware MFA / Passkeys</h4>
+                <p>Pair strong unique passwords with FIDO2 Passkeys or authenticator apps rather than SMS one-time codes.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. NETWORK SECURITY DIAGRAMS VIEW -->
+        <section class="view-section" id="view-architecture">
+          <div class="section-header">
+            <div>
+              <h1>Interactive Defense Architectures</h1>
+              <p class="subtitle">Click any network node to inspect its defensive controls and packet filtering role.</p>
+            </div>
+            <div class="diagram-tabs">
+              <button class="pill active" data-diagram="zerotrust">Zero-Trust DMZ Topology</button>
+              <button class="pill" data-diagram="tls">TLS 1.3 Handshake Flow</button>
+            </div>
+          </div>
+
+          <div class="diagram-workspace">
+            <div class="glass-card diagram-canvas" id="diagramCanvas">
+              <!-- SVG Interactive Diagram Rendered via JS -->
+            </div>
+            <div class="glass-card node-inspector" id="nodeInspector">
+              <span class="badge badge-cyan">NODE INSPECTOR</span>
+              <h3 id="inspectorTitle">Select a Node</h3>
+              <p id="inspectorDesc">Click on any architectural component in the diagram to view its security controls, protocols, and threat mitigation strategies.</p>
+              <div class="inspector-specs" id="inspectorSpecs"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. SECURITY KNOWLEDGE ARTICLES VIEW -->
+        <section class="view-section" id="view-articles">
+          <div class="section-header">
+            <div>
+              <h1>Threat Intelligence & Knowledge Base</h1>
+              <p class="subtitle">Curated briefings on modern cryptographic standards, defense frameworks, and vulnerabilities.</p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="category-pills" id="articleFilters">
+              <button class="pill active" data-category="all">All Briefings</button>
+              <button class="pill" data-category="Architecture">Architecture</button>
+              <button class="pill" data-category="Cryptography">Cryptography</button>
+              <button class="pill" data-category="Cloud Security">Cloud Security</button>
+              <button class="pill" data-category="Incident Response">Incident Response</button>
+            </div>
+          </div>
+
+          <div class="articles-grid" id="articlesGrid">
+            <!-- Populated via JS -->
+          </div>
+        </section>
+
+        <!-- 7. USER PROFILE DASHBOARD VIEW -->
+        <section class="view-section" id="view-profile">
+          <div class="section-header">
+            <div>
+              <h1>Operative Profile & Telemetry</h1>
+              <p class="subtitle">Manage your local profile, review earned certifications, and track quiz mastery.</p>
+            </div>
+          </div>
+
+          <div class="profile-grid">
+            <div class="glass-card profile-card">
+              <div class="profile-banner"></div>
+              <div class="profile-avatar-large" id="profileAvatarLarge">OP</div>
+              <h2 id="profileDisplayName">Cyber Operative</h2>
+              <span class="badge badge-cyan" id="profileDisplayRank">Tier 1: Recruit</span>
+
+              <form id="profileForm" class="profile-form">
+                <div class="input-group">
+                  <label for="operativeNameInput">Callsign / Display Name</label>
+                  <input type="text" id="operativeNameInput" maxlength="28" placeholder="Enter your callsign">
+                </div>
+                <div class="input-group">
+                  <label for="operativeRoleInput">Specialization Track</label>
+                  <select id="operativeRoleInput">
+                    <option value="Blue Team Defender">Blue Team Defender</option>
+                    <option value="Security Architect">Security Architect</option>
+                    <option value="Cryptographic Analyst">Cryptographic Analyst</option>
+                    <option value="SOC Incident Responder">SOC Incident Responder</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Save Operative Profile</button>
+              </form>
+
+              <div class="danger-zone">
+                <button type="button" class="btn btn-danger-outline" id="resetProgressBtn">Reset LocalStorage Progress</button>
+              </div>
+            </div>
+
+            <div class="profile-stats-col">
+              <div class="glass-card">
+                <h3>Clearance Progression</h3>
+                <div class="xp-progress-wrap">
+                  <div class="xp-meta">
+                    <span id="xpCurrentText">0 XP</span>
+                    <span id="xpNextText">Next Rank: 300 XP</span>
+                  </div>
+                  <div class="kpi-bar large"><div class="kpi-fill" id="profileXpBar" style="width: 0%"></div></div>
+                </div>
+                <div class="mini-stats-row">
+                  <div class="mini-stat">
+                    <span class="mini-val" id="statCoursesDone">0</span>
+                    <span class="mini-lbl">Courses Completed</span>
+                  </div>
+                  <div class="mini-stat">
+                    <span class="mini-val" id="statBestQuiz">0%</span>
+                    <span class="mini-lbl">Best Quiz Score</span>
+                  </div>
+                  <div class="mini-stat">
+                    <span class="mini-val" id="statArticlesRead">0</span>
+                    <span class="mini-lbl">Briefings Read</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="glass-card">
+                <h3>Earned Security Badges</h3>
+                <div class="badges-grid" id="badgesGrid">
+                  <!-- Populated via JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Interactive Modal for Courses & Articles -->
+  <div class="modal-backdrop" id="contentModal">
+    <div class="modal-box glass-card">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-cyan" id="modalCategory">CATEGORY</span>
+          <h2 id="modalTitle">Modal Title</h2>
+        </div>
+        <button class="icon-btn close-modal" id="closeModalBtn" aria-label="Close Modal">✕</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Dynamic Content -->
+      </div>
+      <div class="modal-footer" id="modalFooter">
+        <!-- Dynamic Actions -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
